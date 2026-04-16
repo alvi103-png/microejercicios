@@ -1,4 +1,5 @@
+export function wordExist(sentence, word) {
+    const result = sentence.toLowerCase().includes(word.toLowerCase());
 
-export function wordExist() {
-    
+    return result;
 }
